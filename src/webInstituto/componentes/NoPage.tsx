@@ -5,7 +5,7 @@ const NoPage = () => {
   return (
     <Container className="text-center my-5 py-5">
       
-      {/* Muestra la imagen de error 404 (asumiendo que la imagen ya incluye el texto) */}
+      {/* Muestra la imagen de error 404 */}
       <img 
         src="/imagenes/error.jpg" 
         alt="Página no encontrada" 

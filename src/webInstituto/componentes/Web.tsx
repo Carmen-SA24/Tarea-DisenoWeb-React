@@ -4,7 +4,6 @@ import Layout from './Layout';
 import Home from './Home'; 
 import NoPage from './NoPage'; 
 import Noticias from './Noticias';
-// Usa el nombre SliderPage
 import SliderPage from './SliderPage'; 
 
 const Web = () => {
@@ -14,7 +13,6 @@ const Web = () => {
         
         <Route index element={<Home />} />
         
-        {/* Usa el componente SliderPage */}
         <Route path="fotos" element={<SliderPage />} />
         
         <Route path="noticias" element={<Noticias />} />

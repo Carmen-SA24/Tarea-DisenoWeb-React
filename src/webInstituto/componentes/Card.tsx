@@ -16,8 +16,8 @@ const Card: React.FC<CardProps> = ({ title, text, styleClass, imageSrc }) => {
         <BootstrapCard.Img 
           variant="top" 
           src={imageSrc} 
-          className="w-100" // Añadido: Ocupa el 100% del ancho
-          style={{ objectFit: 'cover' }} // Corregido: Se elimina la altura fija
+          className="w-100" 
+          style={{ objectFit: 'cover' }} 
         />
       )}
       

@@ -52,7 +52,6 @@ const Home = () => {
               ))}
             </Row>
 
-            {/* CORRECCIÓN: Se renderiza el Slider completo en el Home */}
             <div className="bg-light p-4 border rounded" id="fotos-slider">
               <h3 className="mb-3 text-center">Galería de Fotos de Andalucía</h3>
               <Slider />

@@ -2,7 +2,6 @@ import React from 'react';
 import { Autocomplete, TextField } from '@mui/material'; 
 import heroesData from '../../assets/heroes.json'; 
 
-// Definimos la estructura exacta del objeto JSON para eliminar el error rojo.
 interface HeroOption {
   superhero: string;
   publisher: string; 
@@ -12,7 +11,7 @@ interface HeroOption {
 const youtubeEmbedUrl = "https://www.youtube.com/embed/t7iYc0yOUc8?si=SU8GPHYg84hbd8Fi"; 
 
 
-// Filtramos solo los héroes de Marvel para cumplir con la tarea.
+// Filtra solo los héroes de Marvel 
 const marvelHeroes = (heroesData as HeroOption[])
     .filter(hero => hero.publisher === 'Marvel Comics');
 
