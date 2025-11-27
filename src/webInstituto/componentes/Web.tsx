@@ -37,7 +37,7 @@ function AvatarRouteComponent() {
       </div>
     );
 
-    // <-- TEXTO FINAL Y LIMPIO: Sin asteriscos y sin coma después de Bienvenido/a -->
+    // <-- Parrafo de Bienvenido/a -->
     textoAdicional = (
       <p style={{ marginTop: '20px', fontSize: '1.1em', color: '#555' }}>
         Bienvenido/a "{nombreUsuario}" a tu página personalizada.
@@ -50,7 +50,7 @@ function AvatarRouteComponent() {
     );
     textoAdicional = (
       <p style={{ marginTop: '20px', fontSize: '1.1em', color: '#888' }}>
-        Introduce tu nombre en la URL para ver tu avatar y tu mensaje de bienvenida.
+        Introduce tu nombre en la URL para ver tu avatar
       </p>
     );
   }
